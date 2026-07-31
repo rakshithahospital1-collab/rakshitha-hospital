@@ -90,7 +90,7 @@ function Home() {
             </h1>
             <p className="mt-5 max-w-xl text-muted-foreground">
               A multi-specialty hospital caring for families across Hyderabad — with{" "}
-              {site.stats.departments} departments, {site.stats.doctors}+ consultants, an on-site
+              {departments.length} departments, {site.stats.doctors}+ consultants, an on-site
               diagnostic centre and an emergency team on duty around the clock.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
