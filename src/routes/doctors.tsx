@@ -8,12 +8,13 @@ import { DoctorCard } from "@/components/site/DoctorCard";
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
 
-type DoctorSearch = { dept?: string };
+type DoctorSearch = { dept: string | undefined };
 
 export const Route = createFileRoute("/doctors")({
   validateSearch: (search: Record<string, unknown>): DoctorSearch => ({
-    dept: typeof search.dept === "string" ? search.dept : undefined,
+    dept: typeof search["dept"] === "string" ? search["dept"] : undefined,
   }),
+
   head: () => ({
     meta: [
       { title: "Our Doctors | Consultants & Surgeons at Rakshitha Hospital" },
