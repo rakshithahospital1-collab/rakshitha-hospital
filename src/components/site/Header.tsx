@@ -32,8 +32,8 @@ export function Header() {
             aria-expanded={open}
             className="inline-flex size-11 items-center justify-center rounded-md border border-border text-foreground lg:hidden"
           >
-            {open ? <Menu className="size-6" aria-hidden="true" style={{ display: "none" }} /> : null}
             {open ? <X className="size-6" aria-hidden="true" /> : <Menu className="size-6" aria-hidden="true" />}
+
           </button>
         </div>
       </div>
