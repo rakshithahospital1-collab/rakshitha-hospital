@@ -30,7 +30,7 @@ export const Route = createFileRoute("/doctors")({
       },
     ],
   }),
-  component: Doctors;
+  component: Doctors,
 });
 
 function Doctors() {
