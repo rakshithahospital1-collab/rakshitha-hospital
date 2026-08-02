@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { Menu, X, Phone } from "lucide-react";
-import { navLinks, site } from "@/data/site";
+import { Menu, X } from "lucide-react";
+import { navLinks } from "@/data/site";
 import { Logo } from "./Logo";
 import { WhatsAppButton } from "./WhatsAppButton";
 
@@ -10,18 +10,9 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-card/95 backdrop-blur">
-      <div className="hidden border-b border-border bg-primary text-primary-foreground md:block">
-        <div className="section-shell flex items-center justify-between py-1.5 text-sm">
-          <p>Open 24×7 for emergencies · Dilsukhnagar, Hyderabad</p>
-          <a href={site.phones.enquiries.href} className="inline-flex items-center gap-2 font-semibold hover:underline">
-            <Phone className="size-4" aria-hidden="true" />
-            {site.phones.enquiries.display}
-          </a>
-        </div>
-      </div>
-
       <div className="section-shell flex items-center justify-between gap-4 py-3">
-        <Logo />
+        <Logo showTagline={false} />
+
 
         <div className="flex items-center gap-2">
           <WhatsAppButton size="sm" className="hidden sm:inline-flex" />
