@@ -17,7 +17,9 @@ export function CoreValues({ values }: { values: CoreValue[] }) {
 
   useEffect(() => {
     const el = ref.current;
+    console.log("[cv] effect", !!el);
     if (!el) return;
+
     const observer = new IntersectionObserver(
       (entries) => {
         if (entries.some((e) => e.isIntersecting)) {
