@@ -7,6 +7,8 @@ import { departments } from "@/data/departments";
 import { PageHeader, SectionHeading, PlaceholderNote } from "@/components/site/Section";
 import { WhatsAppButton, CallButton } from "@/components/site/WhatsAppButton";
 import { MapEmbed } from "@/components/site/MapEmbed";
+import { TestimonialsSection } from "@/components/site/TestimonialsSection";
+import { GallerySection } from "@/components/site/GallerySection";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
