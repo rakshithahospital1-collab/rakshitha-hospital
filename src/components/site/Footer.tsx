@@ -18,7 +18,7 @@ export function Footer() {
         <div>
           <h2 className="text-base font-semibold text-primary-foreground">Quick links</h2>
           <ul className="mt-4 grid grid-cols-2 gap-y-2 text-sm">
-            {navLinks.map((link) => (
+            {footerLinks.map((link) => (
               <li key={link.to}>
                 <Link
                   to={link.to}
