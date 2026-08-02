@@ -81,16 +81,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Rakshitha Hospital | Multi-Specialty Hospital in Dilsukhnagar" },
+      { title: "Rakshitha Hospital, Dilsukhnagar | Multi-Specialty Hospital, Hyderabad" },
       {
         name: "description",
         content:
-          "Rakshitha Hospital, Dilsukhnagar, Hyderabad — multi-specialty care since 2012, with 23 departments, 38+ consultants and a 24×7 emergency centre.",
+          "Multi-specialty hospital in Chaitanyapuri, Dilsukhnagar since 2012 — 23 departments, 38+ consultants, 24×7 trauma & emergency centre and an on-site diagnostic centre.",
       },
       { name: "author", content: "Rakshitha Hospital" },
       { property: "og:site_name", content: "Rakshitha Hospital" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:title", content: "Rakshitha Hospital, Dilsukhnagar | Multi-Specialty Hospital, Hyderabad" },
+      { name: "twitter:title", content: "Rakshitha Hospital, Dilsukhnagar | Multi-Specialty Hospital, Hyderabad" },
+      { property: "og:description", content: "Multi-specialty hospital in Chaitanyapuri, Dilsukhnagar since 2012 — 23 departments, 38+ consultants, 24×7 trauma & emergency centre and an on-site diagnostic centre." },
+      { name: "twitter:description", content: "Multi-specialty hospital in Chaitanyapuri, Dilsukhnagar since 2012 — 23 departments, 38+ consultants, 24×7 trauma & emergency centre and an on-site diagnostic centre." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e86166df-9ca9-412f-bb53-4fd781b82066/id-preview-2a9b0d83--803bc4cc-3764-4e2e-a70b-ce5ee9c7ff71.lovable.app-1785652262046.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e86166df-9ca9-412f-bb53-4fd781b82066/id-preview-2a9b0d83--803bc4cc-3764-4e2e-a70b-ce5ee9c7ff71.lovable.app-1785652262046.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

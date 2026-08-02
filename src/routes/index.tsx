@@ -21,11 +21,11 @@ export const Route = createFileRoute("/")({
         content:
           "Multi-specialty hospital in Chaitanyapuri, Dilsukhnagar since 2012 — 23 departments, 38+ consultants, 24×7 trauma & emergency centre and an on-site diagnostic centre.",
       },
-      { property: "og:title", content: "Rakshitha Hospital — Friend for your health" },
+      { property: "og:title", content: "Rakshitha Hospital, Dilsukhnagar | Multi-Specialty Hospital, Hyderabad" },
       {
         property: "og:description",
         content:
-          "Multi-specialty care in Dilsukhnagar, Hyderabad since 2012. Book an appointment on WhatsApp or call 040-2414 4446.",
+          "Multi-specialty hospital in Chaitanyapuri, Dilsukhnagar since 2012 — 23 departments, 38+ consultants, 24×7 trauma & emergency centre and an on-site diagnostic centre.",
       },
     ],
   }),
