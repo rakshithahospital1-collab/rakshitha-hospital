@@ -14,6 +14,8 @@ import diagnostics from "@/assets/diagnostics.jpg";
 import { facilities } from "@/data/facilities";
 import { PageHeader, SectionHeading, PlaceholderNote } from "@/components/site/Section";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+import { HealthPackagesSection } from "@/components/site/HealthPackagesSection";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/facilities")({
