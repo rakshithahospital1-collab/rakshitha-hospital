@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { HeartHandshake, Target, Eye, Award } from "lucide-react";
+import { HeartHandshake } from "lucide-react";
 
 import reception from "@/assets/reception.jpg";
 import team from "@/assets/team.jpg";
