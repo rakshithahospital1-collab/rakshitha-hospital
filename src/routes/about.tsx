@@ -94,39 +94,70 @@ function About() {
       <section className="border-y border-border bg-secondary/40">
         <div className="section-shell grid gap-8 py-16 md:grid-cols-2">
           <article className="rounded-lg border border-border bg-card p-7">
-            <h2 className="text-2xl text-primary">Our mission</h2>
+            <h2 className="text-2xl text-primary">Our vision</h2>
             <p className="mt-3 text-muted-foreground">
-              To provide dependable, affordable multi-specialty healthcare close to where our
-              patients live — with honest diagnosis, careful treatment and the time to answer
-              every question a family has.
+              “To be the most trusted community centric healthcare partner, where compassionate
+              care, clinical excellence and innovation come together to make quality healthcare
+              accessible and affordable to every life we touch.”
             </p>
           </article>
           <article className="rounded-lg border border-border bg-card p-7">
-            <h2 className="text-2xl text-primary">Our vision</h2>
+            <h2 className="text-2xl text-primary">Our mission</h2>
             <p className="mt-3 text-muted-foreground">
-              To be the hospital that families in and around Dilsukhnagar turn to first and trust
-              completely — recognised for clinical quality, transparency and genuine kindness.
+              “We are committed to delivering patient-centred, compassionate and evidence-based
+              healthcare through clinical excellence, skilled professionals, advanced technology and
+              continuous innovation. We make quality healthcare affordable and accessible by
+              seamlessly integrating hospital care with community-based healthcare, telehealth and
+              doorstep delivery of all healthcare services. We build lasting trust within the
+              communities we serve and improve lives through creating awareness about self-care,
+              preventive care, geriatric care, women &amp; child care, and an unwavering commitment
+              to excellence.”
             </p>
           </article>
         </div>
       </section>
 
       <section className="section-shell py-16">
-        <SectionHeading eyebrow="Our values" title="What guides us every day" />
-        <div className="mt-8 grid gap-5 sm:grid-cols-2">
-          {values.map((v) => (
+        <SectionHeading
+          eyebrow="Our core values"
+          title="R.A.K.S.H.I.T.H.A. — the values behind our name"
+          description="Nine commitments, one for every letter of Rakshitha, that shape how we care for people."
+        />
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {coreValues.map((v) => (
             <article key={v.title} className="flex gap-4 rounded-lg border border-border bg-card p-6">
-              <span className="flex size-11 shrink-0 items-center justify-center rounded-md bg-accent-soft text-primary-dark">
-                <v.icon className="size-5" aria-hidden="true" />
+              <span className="flex size-11 shrink-0 items-center justify-center rounded-md bg-accent-soft font-serif text-lg font-semibold text-primary-dark">
+                {v.letter}
               </span>
               <div>
                 <h3 className="text-lg text-foreground">{v.title}</h3>
-                <p className="mt-1 text-muted-foreground">{v.text}</p>
+                <p className="mt-1 text-sm text-muted-foreground">{v.text}</p>
               </div>
             </article>
           ))}
         </div>
       </section>
+
+      <section className="border-y border-border bg-secondary/40">
+        <div className="section-shell py-16">
+          <SectionHeading
+            eyebrow="Our promise"
+            title="What we promise every patient"
+          />
+          <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {promises.map((p) => (
+              <li
+                key={p}
+                className="flex items-start gap-2.5 rounded-lg border border-border bg-card p-4 text-sm text-foreground"
+              >
+                <HeartHandshake className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
+                <span>{p}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
 
       <section className="border-y border-border bg-secondary/40">
         <div className="section-shell py-16">
