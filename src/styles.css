@@ -7,12 +7,12 @@
 /*
  * Rakshitha Hospital design system.
  *
- * Placeholder brand palette until the high-res logo arrives:
- *   primary  deep medical blue  #0B5394
- *   accent   soft green         #3FA66E
- * Swap the --primary / --accent values below (and their -foreground pairs)
- * to re-theme the entire site from the real logo colours.
+ * Brand palette taken from the hospital logo:
+ *   primary  logo indigo   #423E88
+ *   accent   logo orange   #B96A17 (deepened for text contrast; logo #ED8B2B)
+ *   support  logo blue     #2C7FBF   logo coral #E0554A
  */
+
 
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
