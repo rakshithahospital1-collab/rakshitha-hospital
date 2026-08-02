@@ -1,4 +1,4 @@
-import { type AnyToolDefinition, defineMcp } from "@lovable.dev/mcp-js";
+import { defineMcp } from "@lovable.dev/mcp-js";
 import appointmentLinkTool from "./tools/appointment-link";
 import hospitalInfoTool from "./tools/hospital-info";
 import listDepartmentsTool from "./tools/list-departments";
@@ -19,5 +19,5 @@ export default defineMcp({
     listFacilitiesTool,
     hospitalInfoTool,
     appointmentLinkTool,
-  ] as unknown as AnyToolDefinition[],
+  ] as unknown as Parameters<typeof defineMcp>[0]["tools"],
 });
