@@ -33,7 +33,7 @@ export const Route = createFileRoute("/")({
 });
 
 const trust = [
-  { label: `Caring for patients since ${site.established}`, value: `${new Date().getFullYear() - site.established}+ years` },
+  { label: `Caring for patients since ${site.established}`, value: "14+ years" },
   { label: "Departments & specialties", value: `${departments.length}` },
   { label: "Consultants & surgeons", value: `${site.stats.doctors}+` },
   { label: "Trauma & Emergency Centre", value: "24×7" },
