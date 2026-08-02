@@ -1,8 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import { site } from "@/data/site";
 import { cn } from "@/lib/utils";
+import logoAsset from "@/assets/rakshitha-logo.png.asset.json";
 
-/** Text wordmark placeholder until the client's high-res logo file arrives. */
+/** Official Rakshitha Hospital wordmark. On dark backgrounds it sits on a light plate. */
 export function Logo({
   className,
   inverted = false,
@@ -13,36 +14,27 @@ export function Logo({
   showTagline?: boolean;
 }) {
   return (
-    <Link to="/" className={cn("group flex items-center gap-2.5", className)}>
-      <span
+    <Link to="/" className={cn("group flex flex-col items-start gap-1.5", className)}>
+      <img
+        src={logoAsset.url}
+        alt={`${site.name} logo`}
+        width={485}
+        height={149}
         className={cn(
-          "flex size-10 shrink-0 items-center justify-center rounded-md font-serif text-lg font-semibold",
-          inverted ? "bg-primary-foreground text-primary" : "bg-primary text-primary-foreground",
+          "h-11 w-auto sm:h-12",
+          inverted && "rounded-md bg-primary-foreground px-3 py-1.5",
         )}
-        aria-hidden="true"
-      >
-        R
-      </span>
-      <span className="leading-tight">
+      />
+      {showTagline ? (
         <span
           className={cn(
-            "block font-serif text-lg font-semibold",
-            inverted ? "text-primary-foreground" : "text-primary",
+            "text-xs",
+            inverted ? "text-primary-foreground/75" : "text-muted-foreground",
           )}
         >
-          {site.name}
+          {site.tagline}
         </span>
-        {showTagline ? (
-          <span
-            className={cn(
-              "block text-xs",
-              inverted ? "text-primary-foreground/75" : "text-muted-foreground",
-            )}
-          >
-            {site.tagline}
-          </span>
-        ) : null}
-      </span>
+      ) : null}
     </Link>
   );
 }
