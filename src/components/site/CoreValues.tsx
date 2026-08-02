@@ -25,8 +25,9 @@ export function CoreValues({ values }: { values: CoreValue[] }) {
           observer.disconnect();
         }
       },
-      { rootMargin: "-10% 0px -10% 0px" },
+      { rootMargin: "0px 0px -60px 0px", threshold: 0 },
     );
+
     observer.observe(el);
     return () => observer.disconnect();
   }, []);
