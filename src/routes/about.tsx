@@ -27,27 +27,28 @@ export const Route = createFileRoute("/about")({
   component: About,
 });
 
-const values = [
-  {
-    icon: HeartHandshake,
-    title: "Compassion first",
-    text: "Every patient is somebody's parent, child or partner. We treat people the way we would want our own family treated.",
-  },
-  {
-    icon: Target,
-    title: "Honest advice",
-    text: "We recommend only the tests and treatments you actually need, and we say so when something can wait.",
-  },
-  {
-    icon: Eye,
-    title: "Clear communication",
-    text: "Diagnoses and costs explained in plain language, in the language you are most comfortable with.",
-  },
-  {
-    icon: Award,
-    title: "Clinical quality",
-    text: "Qualified specialists, careful protocols and continuous review of how we look after our patients.",
-  },
+const coreValues = [
+  { letter: "R", title: "Respect", text: "We respect every patient, family member, employee and healthcare professional with dignity and compassion." },
+  { letter: "A", title: "Accountability", text: "We take ownership of our responsibilities and remain accountable for every decision affecting patient care." },
+  { letter: "K", title: "Knowledge & Continuous Learning", text: "We encourage continuous learning, evidence-based medicine, innovation and professional development." },
+  { letter: "S", title: "Service Excellence", text: "We strive to exceed patient expectations through timely, efficient, compassionate and high-quality healthcare services." },
+  { letter: "H", title: "Honesty & Integrity", text: "We practice medicine with honesty, transparency, ethical conduct and fairness." },
+  { letter: "I", title: "Innovation", text: "We embrace modern technology, digital healthcare, AI-supported systems and continuous process improvement to deliver better outcomes." },
+  { letter: "T", title: "Teamwork", text: "We believe outstanding healthcare is achieved through collaboration, mutual respect and multidisciplinary teamwork." },
+  { letter: "H", title: "Healing with Compassion", text: "We care for every patient with empathy, kindness and genuine concern for their physical, emotional and psychological well-being." },
+  { letter: "A", title: "Accessibility & Affordability", text: "We are committed to making quality healthcare available and affordable for everyone without compromising standards." },
+];
+
+const promises = [
+  "Compassion before everything.",
+  "Honest medical advice.",
+  "Evidence-based treatment.",
+  "Transparent communication.",
+  "Affordable quality care.",
+  "Respect for privacy and dignity.",
+  "Timely emergency response.",
+  "Commitment to patient safety.",
+  "Continuous support throughout the healing journey.",
 ];
 
 function About() {
