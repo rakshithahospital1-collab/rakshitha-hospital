@@ -123,20 +123,9 @@ function About() {
           title="R.A.K.S.H.I.T.H.A. — the values behind our name"
           description="Nine commitments, one for every letter of Rakshitha, that shape how we care for people."
         />
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {coreValues.map((v) => (
-            <article key={v.title} className="flex gap-4 rounded-lg border border-border bg-card p-6">
-              <span className="flex size-11 shrink-0 items-center justify-center rounded-md bg-accent-soft font-serif text-lg font-semibold text-primary-dark">
-                {v.letter}
-              </span>
-              <div>
-                <h3 className="text-lg text-foreground">{v.title}</h3>
-                <p className="mt-1 text-sm text-muted-foreground">{v.text}</p>
-              </div>
-            </article>
-          ))}
-        </div>
+        <CoreValues values={coreValues} />
       </section>
+
 
       <section className="border-y border-border bg-secondary/40">
         <div className="section-shell py-16">
