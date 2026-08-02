@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "sdk_version": "0.26.1",
+  "path": "/mcp",
+  "auth": {
+    "type": "none"
+  },
+  "mcp": {
+    "server": {
+      "name": "rakshitha-health-hub",
+      "version": "0.1.0",
+      "title": "Rakshitha Health Hub"
+    },
+    "tools": [
+      {
+        "name": "list_departments",
+        "title": "List departments",
+        "description": "List the specialty departments at Rakshitha Hospital, with a short description of each. Optionally filter by a search term.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {
+            "search": {
+              "description": "Optional case-insensitive term matched against department name and description.",
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "list_doctors",
+        "title": "List doctors",
+        "description": "List the consulting doctors at Rakshitha Hospital with their qualifications and department. Optionally filter by department or by name.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {
+            "department": {
+              "description": "Department name to filter by, e.g. 'Cardiology'. Partial matches allowed.",
+              "type": "string",
+              "minLength": 1
+            },
+            "name": {
+              "description": "Partial doctor name to search for.",
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "list_facilities",
+        "title": "List facilities",
+        "description": "List the facilities and support services available at Rakshitha Hospital, such as emergency care, diagnostics and pharmacy.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "get_hospital_info",
+        "title": "Get hospital info",
+        "description": "Get Rakshitha Hospital's address, phone numbers, email, emergency line and directions link.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "create_appointment_link",
+        "title": "Create appointment WhatsApp link",
+        "description": "Build a prefilled WhatsApp link a patient can open to request an appointment at Rakshitha Hospital. This does not book anything — the hospital confirms over WhatsApp.",
+        "annotations": {
+          "readOnlyHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {
+            "patientName": {
+              "description": "Patient's name, if known.",
+              "type": "string",
+              "minLength": 1
+            },
+            "department": {
+              "description": "Department or specialty the patient wants, e.g. 'Cardiology'.",
+              "type": "string",
+              "minLength": 1
+            },
+            "doctor": {
+              "description": "Preferred doctor's name, if any.",
+              "type": "string",
+              "minLength": 1
+            },
+            "preferredTime": {
+              "description": "Preferred day/time in the patient's own words, e.g. 'tomorrow morning'.",
+              "type": "string",
+              "minLength": 1
+            },
+            "notes": {
+              "description": "Any extra detail to include.",
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            }
+          }
+        },
+        "outputSchema": null
+      }
+    ]
+  }
+}
