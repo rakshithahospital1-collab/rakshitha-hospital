@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
-import { navLinks, site, directionsHref } from "@/data/site";
+import { footerLinks, site, directionsHref } from "@/data/site";
 import { Logo } from "./Logo";
 
 export function Footer() {
