@@ -3,7 +3,15 @@ import { site } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 /** Text wordmark placeholder until the client's high-res logo file arrives. */
-export function Logo({ className, inverted = false }: { className?: string; inverted?: boolean }) {
+export function Logo({
+  className,
+  inverted = false,
+  showTagline = true,
+}: {
+  className?: string;
+  inverted?: boolean;
+  showTagline?: boolean;
+}) {
   return (
     <Link to="/" className={cn("group flex items-center gap-2.5", className)}>
       <span
@@ -24,14 +32,16 @@ export function Logo({ className, inverted = false }: { className?: string; inve
         >
           {site.name}
         </span>
-        <span
-          className={cn(
-            "block text-xs",
-            inverted ? "text-primary-foreground/75" : "text-muted-foreground",
-          )}
-        >
-          {site.tagline}
-        </span>
+        {showTagline ? (
+          <span
+            className={cn(
+              "block text-xs",
+              inverted ? "text-primary-foreground/75" : "text-muted-foreground",
+            )}
+          >
+            {site.tagline}
+          </span>
+        ) : null}
       </span>
     </Link>
   );

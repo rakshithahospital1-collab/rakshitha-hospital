@@ -41,9 +41,14 @@ export const navLinks = [
   { to: "/departments", label: "Departments" },
   { to: "/doctors", label: "Our Doctors" },
   { to: "/facilities", label: "Facilities" },
+  { to: "/contact", label: "Contact Us" },
+] as const;
+
+export const footerLinks = [
+  ...navLinks,
   { to: "/health-packages", label: "Health Packages" },
   { to: "/testimonials", label: "Testimonials" },
   { to: "/gallery", label: "Gallery" },
   { to: "/blog", label: "Blog" },
-  { to: "/contact", label: "Contact Us" },
 ] as const;
+

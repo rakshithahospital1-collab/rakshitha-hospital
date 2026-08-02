@@ -7,6 +7,8 @@ import { departments } from "@/data/departments";
 import { PageHeader, SectionHeading, PlaceholderNote } from "@/components/site/Section";
 import { WhatsAppButton, CallButton } from "@/components/site/WhatsAppButton";
 import { MapEmbed } from "@/components/site/MapEmbed";
+import { TestimonialsSection } from "@/components/site/TestimonialsSection";
+import { GallerySection } from "@/components/site/GallerySection";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
@@ -206,6 +208,31 @@ function Contact() {
         <h2 className="text-xl text-foreground">Find us on the map</h2>
         <MapEmbed className="mt-5 h-95" />
       </section>
+
+      <section id="testimonials" className="scroll-mt-24 border-y border-border bg-secondary/40">
+        <div className="section-shell py-16">
+          <SectionHeading
+            eyebrow="Testimonials"
+            title="In our patients' words"
+            description="We only publish reviews that patients have given us permission to share."
+          />
+          <div className="mt-8">
+            <TestimonialsSection />
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" className="section-shell scroll-mt-24 py-16">
+        <SectionHeading
+          eyebrow="Gallery"
+          title="A look around the hospital"
+          description="Photographs of the building, wards, theatres, equipment and the people who look after you."
+        />
+        <div className="mt-8">
+          <GallerySection />
+        </div>
+      </section>
+
     </>
   );
 }

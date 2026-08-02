@@ -1,0 +1,52 @@
+import { Star } from "lucide-react";
+
+import { PlaceholderNote } from "@/components/site/Section";
+import { TestimonialSlider, testimonials } from "@/components/site/TestimonialSlider";
+import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+
+export function TestimonialsSection() {
+  return (
+    <div>
+      <TestimonialSlider count={6} />
+
+      {testimonials.length === 0 ? (
+        <div className="mt-10 max-w-3xl">
+          <PlaceholderNote>
+            <strong className="font-semibold text-foreground">Awaiting from the hospital:</strong>{" "}
+            patient testimonials and Google reviews with consent. Each one needs a name, a short quote
+            and, optionally, a photo — the slider above fills in automatically.
+          </PlaceholderNote>
+        </div>
+      ) : null}
+
+      <div className="mt-12 flex flex-col items-start gap-4 rounded-lg border border-border bg-secondary/50 p-7 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex items-start gap-3">
+          <Star className="mt-0.5 size-6 shrink-0 text-accent" aria-hidden="true" />
+          <div>
+            <h3 className="text-lg text-foreground">Reviews on Google</h3>
+            <p className="mt-1 text-sm text-muted-foreground">
+              Our Google Business listing link will be added here so you can read and leave reviews
+              directly.
+            </p>
+          </div>
+        </div>
+        <span className="rounded-md border border-dashed border-border bg-card px-4 py-2.5 text-sm text-muted-foreground">
+          Google listing link pending
+        </span>
+      </div>
+
+      <div className="mt-10">
+        <h3 className="text-xl text-foreground">Treated with us recently?</h3>
+        <p className="mt-2 max-w-xl text-muted-foreground">
+          We would be glad to hear about your experience — send us a message and let us know whether
+          we may publish it.
+        </p>
+        <WhatsAppButton
+          className="mt-5"
+          label="Share your experience"
+          message="Hi, I'd like to share my experience at Rakshitha Hospital."
+        />
+      </div>
+    </div>
+  );
+}
