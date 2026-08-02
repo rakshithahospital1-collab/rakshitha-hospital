@@ -32,14 +32,16 @@ export function Logo({
         >
           {site.name}
         </span>
-        <span
-          className={cn(
-            "block text-xs",
-            inverted ? "text-primary-foreground/75" : "text-muted-foreground",
-          )}
-        >
-          {site.tagline}
-        </span>
+        {showTagline ? (
+          <span
+            className={cn(
+              "block text-xs",
+              inverted ? "text-primary-foreground/75" : "text-muted-foreground",
+            )}
+          >
+            {site.tagline}
+          </span>
+        ) : null}
       </span>
     </Link>
   );
