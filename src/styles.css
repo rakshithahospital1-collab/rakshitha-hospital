@@ -173,3 +173,31 @@
   max-width: 76rem;
   padding-inline: 1.25rem;
 }
+
+@keyframes value-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@utility value-row {
+  opacity: 0;
+}
+
+@utility value-row-in {
+  animation: value-rise 0.55s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .value-row {
+    opacity: 1;
+  }
+  .value-row-in {
+    animation: none;
+  }
+}
