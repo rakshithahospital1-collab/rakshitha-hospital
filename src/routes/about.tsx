@@ -5,7 +5,9 @@ import reception from "@/assets/reception.jpg";
 import team from "@/assets/team.jpg";
 import { site } from "@/data/site";
 import { PageHeader, SectionHeading, PlaceholderNote } from "@/components/site/Section";
+import { CoreValues } from "@/components/site/CoreValues";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+
 
 export const Route = createFileRoute("/about")({
   head: () => ({
