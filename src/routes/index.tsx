@@ -66,7 +66,7 @@ function Home() {
   const featuredDoctors = [
     "Dr. Srinivas Reddy",
     "Dr. I. Anupama",
-    "Dr. Suneel",
+    "Dr. Sunil P",
     "Dr. K. R. Venu Gopal Reddy",
     "Dr. Praneeth Reddy",
     "Dr. Jayavardhan",
