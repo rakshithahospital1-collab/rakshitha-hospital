@@ -102,7 +102,7 @@ function Home() {
           <div className="overflow-hidden rounded-lg border border-border bg-card">
             <img
               src={heroCare.url}
-              alt="A doctor at Rakshitha Hospital listening to an elderly patient during a consultation"
+              alt="A nurse attending to a patient in the admission room at Rakshitha Hospital"
               width={1600}
               height={912}
               className="aspect-video w-full object-cover"
@@ -194,7 +194,7 @@ function Home() {
           </div>
           <img
             src={exterior.url}
-            alt="Exterior view of the Rakshitha Hospital building"
+            alt="Inpatient room corridor and admission desk at Rakshitha Hospital"
             width={1600}
             height={900}
             loading="lazy"

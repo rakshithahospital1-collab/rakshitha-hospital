@@ -116,7 +116,7 @@ function Facilities() {
             <div className="mt-14 grid items-center gap-10 rounded-lg border border-border bg-secondary/40 p-6 lg:grid-cols-2 lg:p-10">
               <img
                 src={diagnostics.url}
-                alt="A technician working with analysers in the diagnostic laboratory"
+                alt="Laboratory and sample collection desk at Rakshitha Hospital"
                 width={1600}
                 height={900}
                 loading="lazy"

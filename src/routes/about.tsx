@@ -85,7 +85,7 @@ function About() {
         </div>
         <img
           src={reception.url}
-          alt="The reception and waiting area at Rakshitha Hospital"
+          alt="Reception desk and casualty corridor at Rakshitha Hospital"
           width={1600}
           height={900}
           loading="lazy"
@@ -180,7 +180,7 @@ function About() {
       <section className="section-shell grid items-center gap-10 py-16 lg:grid-cols-2">
         <img
           src={team.url}
-          alt="Doctors and nursing staff of Rakshitha Hospital together in a corridor"
+          alt="Rakshitha Hospital staff at the laboratory and sample collection desk"
           width={1600}
           height={900}
           loading="lazy"
