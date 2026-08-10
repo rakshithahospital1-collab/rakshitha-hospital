@@ -7,10 +7,10 @@ export type Doctor = {
 };
 
 export const doctors: Doctor[] = [
-  { name: "Dr. Gautam Gogityala", qualification: "MBBS, DNB", department: "General Medicine" },
-  { name: "Dr. Aarvind", qualification: "MBBS, DNB", department: "General Medicine" },
+  { name: "Dr. Gautam Gorityala", qualification: "MBBS, DNB", department: "General Medicine" },
+  { name: "Dr. G. Aravind", qualification: "MBBS, DNB", department: "General Medicine" },
 
-  { name: "Dr. Shashi Kiran", qualification: "MS", department: "General & Laparoscopic Surgery" },
+  { name: "Dr. Shashi Kiran", qualification: "MBBS, MS", department: "General & Laparoscopic Surgery" },
   { name: "Dr. Mahender", qualification: "MBBS, MS", department: "General & Laparoscopic Surgery" },
   { name: "Dr. P. Mallikarjun", qualification: "MBBS, MS", department: "General & Laparoscopic Surgery" },
   { name: "Dr. C. Prathyusha", qualification: "MS", department: "General & Laparoscopic Surgery" },
@@ -25,10 +25,10 @@ export const doctors: Doctor[] = [
   { name: "Dr. Srinivas Reddy", qualification: "MD, DM", department: "Cardiology" },
   { name: "Dr. Mallindra Swamy", qualification: "MBBS, MD, DM", department: "Cardiology" },
 
-  { name: "Dr. M. Raja Sekhar Reddy", qualification: "MBBS, MS", department: "ENT" },
+  { name: "Dr. Rajashekar Reddy", qualification: "MBBS, MS", department: "ENT" },
 
   { name: "Dr. Suneel", qualification: "MS", department: "Orthopaedics" },
-  { name: "Dr. B. Srinivasulu", qualification: "MBBS, D.Ortho, MS", department: "Orthopaedics" },
+  { name: "Dr. Srinivas Bodla", qualification: "MBBS, D.Ortho", department: "Orthopaedics" },
   { name: "Dr. Vamshidhar Reddy J", qualification: "MBBS, DNB", department: "Orthopaedics" },
 
   { name: "Dr. Vikas", qualification: "MBBS, DDVL", department: "Dermatology" },
@@ -38,11 +38,11 @@ export const doctors: Doctor[] = [
   { name: "Dr. Nazna", qualification: "MD, DM", department: "Nephrology" },
 
   { name: "Dr. Harikumar Rava", qualification: "MBBS, DPM", department: "Psychiatry" },
-  { name: "Dr. Ravinder Edam", qualification: "MBBS, MD", department: "Psychiatry" },
+  { name: "Dr. Ravindra Edam", qualification: "MBBS, MD", department: "Psychiatry" },
 
   { name: "Dr. Jayavardhan", qualification: "MBBS, MS, MCh", department: "Neurology & Neurosurgery" },
   { name: "Dr. Prashanta Chihnara", qualification: "MBBS, MCh, MS", department: "Neurology & Neurosurgery" },
-  { name: "Dr. Gouri Shankar", qualification: "MS, MCh", department: "Neurology & Neurosurgery" },
+  { name: "Dr. Gauri Shankar J", qualification: "MBBS, MS, MCh", department: "Neurology & Neurosurgery" },
 
   { name: "Dr. A. Ranjeeth Kumar", qualification: "MS, MCh", department: "Vascular Surgery" },
 
@@ -60,7 +60,7 @@ export const doctors: Doctor[] = [
 
   { name: "Dr. K. V. Anil Kumar", qualification: "MD, DNB, Rheumatology", department: "Rheumatology" },
 
-  { name: "Dr. Praveen Haresh", qualification: "MS, MCh", department: "Plastic Surgery" },
+  { name: "Dr. G. Praveen Harish", qualification: "MBBS, MS, MCh", department: "Plastic Surgery" },
   { name: "Dr. Krishna Chaitanya", qualification: "MS, MCh", department: "Plastic Surgery" },
 ];
 

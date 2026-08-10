@@ -14,17 +14,17 @@ import tejaswini from "@/assets/doctors/tejaswini-v.jpg.asset.json";
 
 /** Headshots shared by the hospital, keyed by the doctor's name in `doctors.ts`. */
 export const doctorPhotos: Record<string, string> = {
-  "Dr. Gautam Gogityala": gautam.url,
-  "Dr. Aarvind": aarvind.url,
+  "Dr. Gautam Gorityala": gautam.url,
+  "Dr. G. Aravind": aarvind.url,
   "Dr. Shashi Kiran": shashiKiran.url,
   "Dr. I. Anupama": anupama.url,
   "Dr. B. Bhagya Laxmi": bhagyaLaxmi.url,
   "Dr. Tejaswini V": tejaswini.url,
-  "Dr. M. Raja Sekhar Reddy": rajaSekhar.url,
+  "Dr. Rajashekar Reddy": rajaSekhar.url,
   "Dr. Suneel": suneel.url,
-  "Dr. B. Srinivasulu": srinivasulu.url,
+  "Dr. Srinivas Bodla": srinivasulu.url,
   "Dr. S. Rakesh Roshan": rakeshRoshan.url,
-  "Dr. Ravinder Edam": ravinderEdam.url,
-  "Dr. Gouri Shankar": gouriShankar.url,
-  "Dr. Praveen Haresh": praveenHarish.url,
+  "Dr. Ravindra Edam": ravinderEdam.url,
+  "Dr. Gauri Shankar J": gouriShankar.url,
+  "Dr. G. Praveen Harish": praveenHarish.url,
 };
