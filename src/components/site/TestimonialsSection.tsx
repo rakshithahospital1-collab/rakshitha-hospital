@@ -1,23 +1,12 @@
 import { Star } from "lucide-react";
 
-import { PlaceholderNote } from "@/components/site/Section";
-import { TestimonialSlider, testimonials } from "@/components/site/TestimonialSlider";
+import { TestimonialSlider } from "@/components/site/TestimonialSlider";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 
 export function TestimonialsSection() {
   return (
     <div>
-      <TestimonialSlider count={6} />
-
-      {testimonials.length === 0 ? (
-        <div className="mt-10 max-w-3xl">
-          <PlaceholderNote>
-            <strong className="font-semibold text-foreground">Awaiting from the hospital:</strong>{" "}
-            patient testimonials and Google reviews with consent. Each one needs a name, a short quote
-            and, optionally, a photo — the slider above fills in automatically.
-          </PlaceholderNote>
-        </div>
-      ) : null}
+      <TestimonialSlider />
 
       <div className="mt-12 flex flex-col items-start gap-4 rounded-lg border border-border bg-secondary/50 p-7 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-start gap-3">
