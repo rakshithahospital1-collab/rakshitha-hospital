@@ -208,7 +208,7 @@ function Home() {
           <SectionHeading
             eyebrow="Patient voices"
             title="What families say about us"
-            description="Approved patient testimonials and Google reviews are being collected and will appear here."
+            description="In their own words — experiences shared by patients and families treated at Rakshitha Hospital."
           />
           <div className="mt-8">
             <TestimonialSlider />
