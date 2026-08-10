@@ -169,7 +169,7 @@ function Home() {
             search={{ dept: undefined }}
             className="mt-8 inline-flex min-h-11 items-center rounded-md bg-primary px-5 font-semibold text-primary-foreground hover:bg-primary-dark"
           >
-            See all {site.stats.doctors} doctors
+            See our doctors
           </Link>
         </div>
       </section>
