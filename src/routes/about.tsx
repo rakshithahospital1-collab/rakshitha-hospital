@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { HeartHandshake } from "lucide-react";
 
-import reception from "@/assets/reception.jpg";
-import team from "@/assets/team.jpg";
+import reception from "@/assets/hospital/corridor-casualty.jpg.asset.json";
+import team from "@/assets/hospital/lab-reception.jpg.asset.json";
 import { site } from "@/data/site";
 import { PageHeader, SectionHeading, PlaceholderNote } from "@/components/site/Section";
 import { CoreValues } from "@/components/site/CoreValues";
@@ -84,8 +84,8 @@ function About() {
           </div>
         </div>
         <img
-          src={reception}
-          alt="The reception and waiting area at Rakshitha Hospital"
+          src={reception.url}
+          alt="Reception desk and casualty corridor at Rakshitha Hospital"
           width={1600}
           height={900}
           loading="lazy"
@@ -179,8 +179,8 @@ function About() {
 
       <section className="section-shell grid items-center gap-10 py-16 lg:grid-cols-2">
         <img
-          src={team}
-          alt="Doctors and nursing staff of Rakshitha Hospital together in a corridor"
+          src={team.url}
+          alt="Rakshitha Hospital staff at the laboratory and sample collection desk"
           width={1600}
           height={900}
           loading="lazy"
