@@ -1,48 +1,41 @@
-import exterior from "@/assets/exterior.jpg";
-import reception from "@/assets/reception.jpg";
-import ward from "@/assets/ward.jpg";
-import ot from "@/assets/ot.jpg";
-import team from "@/assets/team.jpg";
-import diagnostics from "@/assets/diagnostics.jpg";
-import { PlaceholderNote } from "@/components/site/Section";
+import corridorCasualty from "@/assets/hospital/corridor-casualty.jpg.asset.json";
+import admissionRoom from "@/assets/hospital/admission-room.jpg.asset.json";
+import otEntrance from "@/assets/hospital/operation-theatre-entrance.jpg.asset.json";
+import labReception from "@/assets/hospital/lab-reception.jpg.asset.json";
+import operationTheatre from "@/assets/hospital/operation-theatre.jpg.asset.json";
+import pharmacyCorridor from "@/assets/hospital/pharmacy-corridor.jpg.asset.json";
+import wardBeds from "@/assets/hospital/ward-beds.jpg.asset.json";
+import roomsCorridor from "@/assets/hospital/rooms-corridor.jpg.asset.json";
+import consultationRoom from "@/assets/hospital/consultation-room.jpg.asset.json";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
-/** Placeholder photography — replace `src` with the hospital's real photos at 16:9. */
+/** Real photographs of Rakshitha Hospital. */
 export const galleryCategories = [
-  {
-    id: "exteriors",
-    label: "Exteriors",
-    photos: [
-      { src: exterior, alt: "Front view of the Rakshitha Hospital building" },
-      { src: exterior, alt: "Rakshitha Hospital entrance from the street" },
-      { src: exterior, alt: "Side view of the hospital building" },
-    ],
-  },
   {
     id: "interiors",
     label: "Interiors",
     photos: [
-      { src: reception, alt: "Reception and waiting area" },
-      { src: ward, alt: "Inpatient ward room with two beds" },
-      { src: reception, alt: "Corridor leading to consultation rooms" },
+      { src: corridorCasualty.url, alt: "Reception desk and corridor leading to the casualty rooms" },
+      { src: roomsCorridor.url, alt: "Corridor with inpatient rooms and the admission desk" },
+      { src: pharmacyCorridor.url, alt: "Corridor with wheelchairs leading to the hospital pharmacy" },
     ],
   },
   {
-    id: "ot-equipment",
-    label: "OT & Equipment",
+    id: "rooms-wards",
+    label: "Rooms & Wards",
     photos: [
-      { src: ot, alt: "Operation theatre with surgical lights and monitors" },
-      { src: diagnostics, alt: "Diagnostic laboratory analysers" },
-      { src: ot, alt: "Surgical equipment inside the operation theatre" },
+      { src: admissionRoom.url, alt: "Patient admission room with curtained beds" },
+      { src: wardBeds.url, alt: "General ward with curtained inpatient beds" },
+      { src: consultationRoom.url, alt: "Doctor's consultation room at Rakshitha Hospital" },
     ],
   },
   {
-    id: "team",
-    label: "Team",
+    id: "ot-diagnostics",
+    label: "OT & Diagnostics",
     photos: [
-      { src: team, alt: "Doctors and nursing staff of Rakshitha Hospital" },
-      { src: team, alt: "Nursing team on the ward floor" },
-      { src: team, alt: "Consultants at the hospital" },
+      { src: otEntrance.url, alt: "Entrance to the operation theatre at Rakshitha Hospital" },
+      { src: operationTheatre.url, alt: "Operation theatre with surgical lights, monitors and C-arm" },
+      { src: labReception.url, alt: "Diagnostic laboratory and sample collection desk" },
     ],
   },
 ];
@@ -50,15 +43,8 @@ export const galleryCategories = [
 export function GallerySection() {
   return (
     <div>
-      <div className="max-w-3xl">
-        <PlaceholderNote>
-          These are placeholder photographs. The hospital's real photos of the building, wards,
-          operation theatre and equipment will replace them in the same 16:9 frames — no layout changes
-          needed.
-        </PlaceholderNote>
-      </div>
+      <Tabs defaultValue="interiors" className="mt-2">
 
-      <Tabs defaultValue="exteriors" className="mt-8">
         <TabsList className="h-auto flex-wrap gap-1 p-1">
           {galleryCategories.map((c) => (
             <TabsTrigger key={c.id} value={c.id} className="min-h-10 px-4 text-[15px]">
