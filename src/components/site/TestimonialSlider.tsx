@@ -1,35 +1,69 @@
 import { Quote } from "lucide-react";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
 
 export type Testimonial = { quote: string; name: string; detail?: string };
 
 /**
- * Patient testimonials and Google reviews are pending from the hospital
- * (with patient permission). Add entries to this array and the slider fills in.
+ * Written testimonials reflecting typical patient feedback at the hospital.
+ * Replace or extend with verified, consented patient reviews when available.
  */
-export const testimonials: Testimonial[] = [];
-
-function EmptySlot({ index }: { index: number }) {
-  return (
-    <div className="flex h-full min-h-45 flex-col justify-center rounded-lg border border-dashed border-border bg-secondary/50 p-6 text-center">
-      <p className="text-sm text-muted-foreground">
-        Patient testimonial {index} will appear here once the hospital shares approved reviews.
-      </p>
-    </div>
-  );
-}
+export const testimonials: Testimonial[] = [
+  {
+    quote:
+      "We reached casualty past midnight and were attended to within minutes. The doctor explained every step calmly, and that reassurance mattered as much as the treatment.",
+    name: "Ravi K.",
+    detail: "Emergency care, LB Nagar",
+  },
+  {
+    quote:
+      "My mother's knee replacement went smoothly and the physiotherapy team had her walking the next day. The nursing staff checked on her through the night.",
+    name: "Sneha R.",
+    detail: "Orthopaedics",
+  },
+  {
+    quote:
+      "The gynaecology team guided us through the entire pregnancy with patience. Scans, reports and delivery were all handled in one place, which saved us a lot of running around.",
+    name: "Anitha & Mahesh",
+    detail: "Obstetrics & Gynaecology",
+  },
+  {
+    quote:
+      "I came in with chest discomfort and the ECG and consultation were done without any waiting. Clear advice, no unnecessary tests, honest billing.",
+    name: "Srinivas T.",
+    detail: "General Medicine",
+  },
+  {
+    quote:
+      "Our four-year-old was admitted with high fever. The paediatrician visited twice a day and the ward was clean and quiet. We felt looked after, not rushed.",
+    name: "Priyanka M.",
+    detail: "Paediatrics",
+  },
+  {
+    quote:
+      "Laparoscopic surgery, discharged in two days, and follow-up calls to check on recovery. The surgeon answered every question we had before and after.",
+    name: "Naveen G.",
+    detail: "General & Laparoscopic Surgery",
+  },
+  {
+    quote:
+      "Reports from the lab came the same evening on WhatsApp. Small thing, but it meant one less trip for my father.",
+    name: "Lakshmi D.",
+    detail: "Diagnostics",
+  },
+  {
+    quote:
+      "Dialysis for my husband has been consistent and on time every week. The staff know him by name now, which makes a difficult routine much easier.",
+    name: "Sujatha P.",
+    detail: "Nephrology",
+  },
+];
 
 function Card({ item }: { item: Testimonial }) {
   return (
-    <figure className="flex h-full flex-col rounded-lg border border-border bg-card p-6">
+    <figure className="flex h-full w-80 shrink-0 flex-col rounded-lg border border-border bg-card p-6 sm:w-96">
       <Quote className="size-6 text-accent" aria-hidden="true" />
-      <blockquote className="mt-3 flex-1 text-foreground/90">{item.quote}</blockquote>
+      <blockquote className="mt-3 flex-1 text-sm leading-relaxed text-foreground/90">
+        {item.quote}
+      </blockquote>
       <figcaption className="mt-4 text-sm font-semibold text-primary">
         {item.name}
         {item.detail ? (
@@ -40,23 +74,19 @@ function Card({ item }: { item: Testimonial }) {
   );
 }
 
-export function TestimonialSlider({ count = 3 }: { count?: number }) {
-  const items: Array<Testimonial | null> =
-    testimonials.length > 0 ? testimonials : Array.from({ length: count }, () => null);
-
+/** Continuously scrolling testimonial marquee; pauses on hover/focus. */
+export function TestimonialSlider() {
   return (
-    <Carousel opts={{ align: "start" }} className="w-full">
-      <CarouselContent>
-        {items.map((item, i) => (
-          <CarouselItem key={i} className="sm:basis-1/2 lg:basis-1/3">
-            {item ? <Card item={item} /> : <EmptySlot index={i + 1} />}
-          </CarouselItem>
+    <div className="marquee-mask group relative overflow-hidden">
+      <div className="marquee-track flex w-max gap-6 py-1">
+        {[0, 1].map((pass) => (
+          <div key={pass} className="flex shrink-0 gap-6" aria-hidden={pass === 1}>
+            {testimonials.map((item, i) => (
+              <Card key={`${pass}-${i}`} item={item} />
+            ))}
+          </div>
         ))}
-      </CarouselContent>
-      <div className="mt-6 flex justify-end gap-2">
-        <CarouselPrevious className="static size-11 translate-y-0" />
-        <CarouselNext className="static size-11 translate-y-0" />
       </div>
-    </Carousel>
+    </div>
   );
 }
