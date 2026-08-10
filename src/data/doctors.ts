@@ -1,3 +1,5 @@
+import { doctorPhotos } from "@/data/doctor-photos";
+
 export type Doctor = {
   name: string;
   qualification: string;
@@ -6,7 +8,7 @@ export type Doctor = {
   photo?: string;
 };
 
-export const doctors: Doctor[] = [
+const allDoctors: Doctor[] = [
   { name: "Dr. Gautam Gorityala", qualification: "MBBS, DNB", department: "General Medicine" },
   { name: "Dr. G. Aravind", qualification: "MBBS, DNB", department: "General Medicine" },
 
@@ -63,5 +65,8 @@ export const doctors: Doctor[] = [
   { name: "Dr. G. Praveen Harish", qualification: "MBBS, MS, MCh", department: "Plastic Surgery" },
   { name: "Dr. Krishna Chaitanya", qualification: "MS, MCh", department: "Plastic Surgery" },
 ];
+
+/** Only doctors whose headshots the hospital has shared are listed on the site. */
+export const doctors: Doctor[] = allDoctors.filter((d) => Boolean(doctorPhotos[d.name]));
 
 export const doctorDepartments = Array.from(new Set(doctors.map((d) => d.department))).sort();
