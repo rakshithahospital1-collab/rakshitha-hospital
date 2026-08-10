@@ -10,7 +10,7 @@ import {
   Accessibility,
 } from "lucide-react";
 
-import diagnostics from "@/assets/diagnostics.jpg";
+import diagnostics from "@/assets/hospital/lab-reception.jpg.asset.json";
 import { facilities } from "@/data/facilities";
 import { PageHeader, SectionHeading, PlaceholderNote } from "@/components/site/Section";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
@@ -115,7 +115,7 @@ function Facilities() {
 
             <div className="mt-14 grid items-center gap-10 rounded-lg border border-border bg-secondary/40 p-6 lg:grid-cols-2 lg:p-10">
               <img
-                src={diagnostics}
+                src={diagnostics.url}
                 alt="A technician working with analysers in the diagnostic laboratory"
                 width={1600}
                 height={900}
