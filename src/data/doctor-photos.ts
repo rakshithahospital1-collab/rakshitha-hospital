@@ -21,7 +21,7 @@ export const doctorPhotos: Record<string, string> = {
   "Dr. B. Bhagya Laxmi": bhagyaLaxmi.url,
   "Dr. Tejaswini V": tejaswini.url,
   "Dr. Rajashekar Reddy": rajaSekhar.url,
-  "Dr. Suneel": suneel.url,
+  "Dr. Sunil P": suneel.url,
   "Dr. Srinivas Bodla": srinivasulu.url,
   "Dr. S. Rakesh Roshan": rakeshRoshan.url,
   "Dr. Ravindra Edam": ravinderEdam.url,

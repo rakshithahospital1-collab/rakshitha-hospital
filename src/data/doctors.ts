@@ -27,7 +27,7 @@ export const doctors: Doctor[] = [
 
   { name: "Dr. Rajashekar Reddy", qualification: "MBBS, MS", department: "ENT" },
 
-  { name: "Dr. Suneel", qualification: "MS", department: "Orthopaedics" },
+  { name: "Dr. Sunil P", qualification: "MBBS, MS", department: "Orthopaedics" },
   { name: "Dr. Srinivas Bodla", qualification: "MBBS, D.Ortho", department: "Orthopaedics" },
   { name: "Dr. Vamshidhar Reddy J", qualification: "MBBS, DNB", department: "Orthopaedics" },
 
