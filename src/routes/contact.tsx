@@ -20,7 +20,7 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Rakshitha Hospital, Chaitanyapuri, Dilsukhnagar, Hyderabad – 500060. Enquiries 040-2414 4446, appointments on WhatsApp 93935 84446.",
+          "Rakshitha Hospital, Chaitanyapuri, Dilsukhnagar, Hyderabad – 500060. Call or book on WhatsApp: 93935 84446.",
       },
       { property: "og:title", content: "Contact Rakshitha Hospital, Dilsukhnagar" },
       {
