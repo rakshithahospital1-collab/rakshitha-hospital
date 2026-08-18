@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ShieldCheck, Stethoscope, Activity, FlaskConical, MapPin, Phone, Mail } from "lucide-react";
 
-import heroCare from "@/assets/hospital/admission-room.jpg.asset.json";
+import heroCare from "@/assets/hospital/operation-theatre-new.jpg.asset.json";
 import exterior from "@/assets/hospital/rooms-corridor.jpg.asset.json";
 import { site, directionsHref } from "@/data/site";
 import { departments } from "@/data/departments";
@@ -102,7 +102,7 @@ function Home() {
           <div className="overflow-hidden rounded-lg border border-border bg-card">
             <img
               src={heroCare.url}
-              alt="A nurse attending to a patient in the admission room at Rakshitha Hospital"
+              alt="Modern operation theatre at Rakshitha Hospital with surgical lights, monitors and advanced equipment"
               width={1600}
               height={912}
               className="aspect-video w-full object-cover"
