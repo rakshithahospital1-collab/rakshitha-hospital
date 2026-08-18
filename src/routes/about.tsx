@@ -4,7 +4,7 @@ import { HeartHandshake } from "lucide-react";
 import reception from "@/assets/hospital/corridor-casualty.jpg.asset.json";
 import team from "@/assets/hospital/lab-reception.jpg.asset.json";
 import { site } from "@/data/site";
-import { PageHeader, SectionHeading, PlaceholderNote } from "@/components/site/Section";
+import { PageHeader, SectionHeading } from "@/components/site/Section";
 import { CoreValues } from "@/components/site/CoreValues";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 
