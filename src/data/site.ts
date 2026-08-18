@@ -12,10 +12,13 @@ export const site = {
   addressOneLine:
     "H.No: 1-7-93, beside Aiyengar Bakery, Chaitanyapuri, Dilsukhnagar, K.V. Rangareddy, Telangana – 500060",
   phones: {
-    enquiries: { label: "Enquiries", display: "040-2414 4446", href: "tel:04024144446" },
-    appointments: { label: "Appointments / WhatsApp", display: "93935 84446", href: "tel:+919393584446" },
-    additional: { label: "Additional line", display: "70935 84446", href: "tel:+917093584446" },
+    main: {
+      label: "Calls & appointments",
+      display: "93935 84446",
+      href: "tel:+919393584446",
+    },
   },
+
   email: "admin@rakshithahospital.com",
   whatsappNumber: "919393584446",
   mapsQuery:
