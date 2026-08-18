@@ -4,7 +4,7 @@ import { HeartHandshake } from "lucide-react";
 import reception from "@/assets/hospital/corridor-casualty.jpg.asset.json";
 import team from "@/assets/hospital/lab-reception.jpg.asset.json";
 import { site } from "@/data/site";
-import { PageHeader, SectionHeading, PlaceholderNote } from "@/components/site/Section";
+import { PageHeader, SectionHeading } from "@/components/site/Section";
 import { CoreValues } from "@/components/site/CoreValues";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 
@@ -149,33 +149,6 @@ function About() {
         </div>
       </section>
 
-
-      <section className="border-y border-border bg-secondary/40">
-        <div className="section-shell py-16">
-          <SectionHeading
-            eyebrow="Accreditations"
-            title="Registrations & accreditations"
-            description="Certification badges and registration numbers will be published here once the hospital shares them."
-          />
-          <div className="mt-8 grid gap-4 sm:grid-cols-3">
-            {["NABH", "ISO", "Government registration"].map((label) => (
-              <div
-                key={label}
-                className="flex aspect-video items-center justify-center rounded-lg border border-dashed border-border bg-card text-sm text-muted-foreground"
-              >
-                {label} — pending
-              </div>
-            ))}
-          </div>
-          <div className="mt-6 max-w-2xl">
-            <PlaceholderNote>
-              Awaiting NABH / ISO / government registration details from the hospital. Send the
-              certificate images and registration numbers and they will slot straight into these
-              three cards.
-            </PlaceholderNote>
-          </div>
-        </div>
-      </section>
 
       <section className="section-shell grid items-center gap-10 py-16 lg:grid-cols-2">
         <img
