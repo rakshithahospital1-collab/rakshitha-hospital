@@ -44,7 +44,7 @@ export function WhatsAppButton({
 export function CallButton({
   className,
   label = "Call Now",
-  href = site.phones.enquiries.href,
+  href = site.phones.main.href,
 }: {
   className?: string;
   label?: string;

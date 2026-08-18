@@ -95,7 +95,7 @@ function Home() {
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <WhatsAppButton size="lg" />
-              <CallButton className="min-h-13 px-6 text-base" label={`Call ${site.phones.enquiries.display}`} />
+              <CallButton className="min-h-13 px-6 text-base" label={`Call ${site.phones.main.display}`} />
             </div>
           </div>
 
@@ -228,10 +228,10 @@ function Home() {
               <li className="flex gap-3">
                 <Phone className="mt-1 size-5 shrink-0 text-primary" aria-hidden="true" />
                 <span className="flex flex-col">
-                  <a href={site.phones.enquiries.href} className="font-semibold hover:underline">
-                    {site.phones.enquiries.display}
+                  <a href={site.phones.main.href} className="font-semibold hover:underline">
+                    {site.phones.main.display}
                   </a>
-                  <span className="text-sm text-muted-foreground">{site.phones.enquiries.label}</span>
+                  <span className="text-sm text-muted-foreground">{site.phones.main.label}</span>
                 </span>
               </li>
               <li className="flex gap-3">

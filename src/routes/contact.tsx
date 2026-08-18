@@ -105,7 +105,7 @@ function Contact() {
 
           <div className="mt-8 flex flex-wrap gap-3">
             <WhatsAppButton />
-            <CallButton label={`Call ${site.phones.enquiries.display}`} />
+            <CallButton label={`Call ${site.phones.main.display}`} />
             <a
               href={directionsHref}
               target="_blank"
