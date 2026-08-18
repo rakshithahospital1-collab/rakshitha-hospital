@@ -9,7 +9,7 @@ const schema = {
   foundingDate: String(site.established),
   url: "https://rakshithahospital.com/",
   email: site.email,
-  telephone: "+91-40-2414-4446",
+  telephone: "+91-93935-84446",
   address: {
     "@type": "PostalAddress",
     streetAddress: `${site.address.line1}, ${site.address.line2}`,

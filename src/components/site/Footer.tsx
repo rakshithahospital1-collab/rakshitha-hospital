@@ -44,12 +44,10 @@ export function Footer() {
             <li className="flex gap-2.5">
               <Phone className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
               <span className="flex flex-col">
-                <a href={site.phones.enquiries.href} className="hover:underline">
-                  {site.phones.enquiries.display} (enquiries)
+                <a href={site.phones.main.href} className="hover:underline">
+                  {site.phones.main.display} (calls &amp; appointments)
                 </a>
-                <a href={site.phones.appointments.href} className="hover:underline">
-                  {site.phones.appointments.display} (appointments)
-                </a>
+
               </span>
             </li>
             <li className="flex gap-2.5">
