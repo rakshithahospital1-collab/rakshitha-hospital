@@ -10,7 +10,7 @@ import {
   Accessibility,
 } from "lucide-react";
 
-import diagnostics from "@/assets/hospital/lab-reception.jpg.asset.json";
+import diagnostics from "@/assets/hospital/lab-reception.jpg";
 import { facilities } from "@/data/facilities";
 import { PageHeader, SectionHeading, PlaceholderNote } from "@/components/site/Section";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
@@ -115,7 +115,7 @@ function Facilities() {
 
             <div className="mt-14 grid items-center gap-10 rounded-lg border border-border bg-secondary/40 p-6 lg:grid-cols-2 lg:p-10">
               <img
-                src={diagnostics.url}
+                src={diagnostics}
                 alt="Laboratory and sample collection desk at Rakshitha Hospital"
                 width={1600}
                 height={900}

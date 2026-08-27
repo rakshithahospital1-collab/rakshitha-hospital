@@ -1,8 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ShieldCheck, Stethoscope, Activity, FlaskConical, MapPin, Phone, Mail } from "lucide-react";
 
-import heroCare from "@/assets/hospital/operation-theatre-new.jpg.asset.json";
-import exterior from "@/assets/hospital/rooms-corridor.jpg.asset.json";
+import heroCare from "@/assets/hospital/operation-theatre-new.jpg";
+import exterior from "@/assets/hospital/rooms-corridor.jpg";
 import { site, directionsHref } from "@/data/site";
 import { departments } from "@/data/departments";
 import { doctors } from "@/data/doctors";
@@ -101,7 +101,7 @@ function Home() {
 
           <div className="overflow-hidden rounded-lg border border-border bg-card">
             <img
-              src={heroCare.url}
+              src={heroCare}
               alt="Modern operation theatre at Rakshitha Hospital with surgical lights, monitors and advanced equipment"
               width={1600}
               height={912}
@@ -193,7 +193,7 @@ function Home() {
             </ul>
           </div>
           <img
-            src={exterior.url}
+            src={exterior}
             alt="Inpatient room corridor and admission desk at Rakshitha Hospital"
             width={1600}
             height={900}

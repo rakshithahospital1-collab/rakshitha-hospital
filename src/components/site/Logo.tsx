@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { site } from "@/data/site";
 import { cn } from "@/lib/utils";
-import logoLight from "@/assets/rakshitha-logo-light.png.asset.json";
-import logoDark from "@/assets/rakshitha-logo-dark.png.asset.json";
+import logoLight from "@/assets/rakshitha-logo-light.png";
+import logoDark from "@/assets/rakshitha-logo-dark.png";
 
 /**
  * Official Rakshitha Hospital wordmark.
@@ -29,7 +29,7 @@ export function Logo({
     <Link to="/" className={cn("group flex flex-col items-start gap-1.5", className)}>
       {inverted ? (
         <img
-          src={logoDark.url}
+          src={logoDark}
           alt={`${site.name} logo`}
           width={811}
           height={220}
@@ -38,14 +38,14 @@ export function Logo({
       ) : (
         <>
           <img
-            src={logoLight.url}
+            src={logoLight}
             alt={`${site.name} logo`}
             width={811}
             height={220}
             className={cn(imgBase, "block dark:hidden")}
           />
           <img
-            src={logoDark.url}
+            src={logoDark}
             alt=""
             aria-hidden="true"
             width={811}
