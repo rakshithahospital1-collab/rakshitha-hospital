@@ -26,6 +26,12 @@ export function DoctorCard({ doctor }: { doctor: Doctor }) {
       <div className="flex flex-1 flex-col p-4">
         <h3 className="text-lg leading-snug text-foreground">{doctor.name}</h3>
         <p className="mt-1 text-sm text-muted-foreground">{doctor.qualification}</p>
+        {doctor.registration ? (
+          <p className="mt-1 text-xs text-muted-foreground">Registration: {doctor.registration}</p>
+        ) : null}
+        {doctor.opTimings ? (
+          <p className="mt-1 text-xs text-muted-foreground">OP: {doctor.opTimings}</p>
+        ) : null}
         <Link
           to="/doctors"
           search={{ dept: doctor.department }}

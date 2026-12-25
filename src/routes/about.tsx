@@ -4,6 +4,8 @@ import { HeartHandshake } from "lucide-react";
 import reception from "@/assets/hospital/corridor-casualty.jpg";
 import team from "@/assets/hospital/lab-reception.jpg";
 import { site } from "@/data/site";
+import { departments } from "@/data/departments";
+import { doctors } from "@/data/doctors";
 import { PageHeader, SectionHeading } from "@/components/site/Section";
 import { CoreValues } from "@/components/site/CoreValues";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
@@ -35,7 +37,7 @@ const coreValues = [
   { letter: "K", title: "Knowledge & Continuous Learning", text: "We encourage continuous learning, evidence-based medicine, innovation and professional development." },
   { letter: "S", title: "Service Excellence", text: "We strive to exceed patient expectations through timely, efficient, compassionate and high-quality healthcare services." },
   { letter: "H", title: "Honesty & Integrity", text: "We practice medicine with honesty, transparency, ethical conduct and fairness." },
-  { letter: "I", title: "Innovation", text: "We embrace modern technology, digital healthcare, AI-supported systems and continuous process improvement to deliver better outcomes." },
+  { letter: "I", title: "Innovation", text: "We adopt technology where it helps patients and staff, and review our processes regularly." },
   { letter: "T", title: "Teamwork", text: "We believe outstanding healthcare is achieved through collaboration, mutual respect and multidisciplinary teamwork." },
   { letter: "H", title: "Healing with Compassion", text: "We care for every patient with empathy, kindness and genuine concern for their physical, emotional and psychological well-being." },
   { letter: "A", title: "Accessibility & Affordability", text: "We are committed to making quality healthcare available and affordable for everyone without compromising standards." },
@@ -73,8 +75,8 @@ function About() {
             </p>
             <p>
               What began as a small general-practice and surgical setup has grown into a
-              multi-specialty hospital with {site.stats.departments} departments,{" "}
-              {site.stats.doctors}+ consultants and surgeons, an on-site diagnostic centre and a
+              multi-specialty hospital with {departments.length} departments,{" "}
+              {doctors.length} consultants, an on-site diagnostic centre and a
               trauma and emergency team on duty 24 hours a day.
             </p>
             <p>
@@ -98,22 +100,15 @@ function About() {
           <article className="rounded-lg border border-border bg-card p-7">
             <h2 className="text-2xl text-primary">Our vision</h2>
             <p className="mt-3 text-muted-foreground">
-              “To be the most trusted community centric healthcare partner, where compassionate
-              care, clinical excellence and innovation come together to make quality healthcare
-              accessible and affordable to every life we touch.”
+              “To give the families of Dilsukhnagar and nearby areas safe, ethical and affordable
+              care close to home.”
             </p>
           </article>
           <article className="rounded-lg border border-border bg-card p-7">
             <h2 className="text-2xl text-primary">Our mission</h2>
             <p className="mt-3 text-muted-foreground">
-              “We are committed to delivering patient-centred, compassionate and evidence-based
-              healthcare through clinical excellence, skilled professionals, advanced technology and
-              continuous innovation. We make quality healthcare affordable and accessible by
-              seamlessly integrating hospital care with community-based healthcare, telehealth and
-              doorstep delivery of all healthcare services. We build lasting trust within the
-              communities we serve and improve lives through creating awareness about self-care,
-              preventive care, geriatric care, women &amp; child care, and an unwavering commitment
-              to excellence.”
+              “We provide outpatient, inpatient, emergency and diagnostic care, following
+              evidence-based practice and explaining each step to patients and families.”
             </p>
           </article>
         </div>

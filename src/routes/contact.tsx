@@ -4,10 +4,10 @@ import { MapPin, Phone, Mail, Clock } from "lucide-react";
 
 import { site, directionsHref, whatsappLink } from "@/data/site";
 import { departments } from "@/data/departments";
-import { PageHeader, SectionHeading, PlaceholderNote } from "@/components/site/Section";
+import { PageHeader, SectionHeading } from "@/components/site/Section";
 import { WhatsAppButton, CallButton } from "@/components/site/WhatsAppButton";
 import { MapEmbed } from "@/components/site/MapEmbed";
-import { TestimonialsSection } from "@/components/site/TestimonialsSection";
+import { GoogleReviewsLink } from "@/components/site/GoogleReviewsLink";
 import { GallerySection } from "@/components/site/GallerySection";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -116,13 +116,6 @@ function Contact() {
             </a>
           </div>
 
-          <div className="mt-8 max-w-xl">
-            <PlaceholderNote>
-              Please confirm that <strong className="text-foreground">{site.email}</strong> is live
-              before launch. The alternate address on the discovery sheet reads
-              "Rakshithahospital4446@gamil.com" — "gamil.com" is very likely a typo for "gmail.com".
-            </PlaceholderNote>
-          </div>
         </div>
 
         <div>
@@ -209,16 +202,9 @@ function Contact() {
         <MapEmbed className="mt-5 h-95" />
       </section>
 
-      <section id="testimonials" className="scroll-mt-24 border-y border-border bg-secondary/40">
+      <section id="reviews" className="scroll-mt-24 border-y border-border bg-secondary/40">
         <div className="section-shell py-16">
-          <SectionHeading
-            eyebrow="Testimonials"
-            title="In our patients' words"
-            description="We only publish reviews that patients have given us permission to share."
-          />
-          <div className="mt-8">
-            <TestimonialsSection />
-          </div>
+          <GoogleReviewsLink />
         </div>
       </section>
 

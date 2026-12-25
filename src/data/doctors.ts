@@ -6,6 +6,10 @@ export type Doctor = {
   department: string;
   /** Add a photo import path here once the client's headshots arrive. */
   photo?: string;
+  /** Registration council and number (NMC guidelines, Expl. IV to cl. 3.2), e.g. "Telangana State Medical Council, No. 12345". */
+  registration?: string;
+  /** OP days and hours, e.g. "Mon–Sat, 10 AM – 2 PM". */
+  opTimings?: string;
 };
 
 const allDoctors: Doctor[] = [

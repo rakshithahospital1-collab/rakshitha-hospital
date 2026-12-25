@@ -23,10 +23,6 @@ export const site = {
   whatsappNumber: "919393584446",
   mapsQuery:
     "Rakshitha+Hospital,+1-7-93,+Chaitanyapuri,+Dilsukhnagar,+Hyderabad,+Telangana+500060",
-  stats: {
-    departments: 23,
-    doctors: 38,
-  },
 } as const;
 
 export function whatsappLink(message: string): string {
@@ -50,7 +46,6 @@ export const navLinks = [
 export const footerLinks = [
   ...navLinks,
   { to: "/health-packages", label: "Health Packages" },
-  { to: "/testimonials", label: "Testimonials" },
   { to: "/gallery", label: "Gallery" },
   { to: "/blog", label: "Blog" },
 ] as const;

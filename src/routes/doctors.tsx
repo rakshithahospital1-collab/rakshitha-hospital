@@ -21,13 +21,13 @@ export const Route = createFileRoute("/doctors")({
       {
         name: "description",
         content:
-          "Browse 38 consultants and surgeons at Rakshitha Hospital, Dilsukhnagar — filter by specialty and book an appointment on WhatsApp.",
+          "Consultants at Rakshitha Hospital, Dilsukhnagar, with qualifications and department — filter by specialty and book an appointment on WhatsApp.",
       },
       { property: "og:title", content: "Our Doctors | Rakshitha Hospital" },
       {
         property: "og:description",
         content:
-          "38 qualified consultants and surgeons across 20+ specialties in Dilsukhnagar, Hyderabad.",
+          "Consultants at Rakshitha Hospital, Dilsukhnagar, Hyderabad, with qualifications and department.",
       },
     ],
   }),

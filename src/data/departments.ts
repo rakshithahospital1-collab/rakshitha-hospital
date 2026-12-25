@@ -24,7 +24,7 @@ export const departments: Department[] = [
     slug: "general-laparoscopic-surgery",
     name: "General & Laparoscopic Surgery",
     description:
-      "Routine and keyhole (laparoscopic) surgery for hernia, gallbladder, appendix, piles and abdominal problems. Smaller cuts usually mean less pain and a quicker return home.",
+      "Routine and keyhole (laparoscopic) surgery for hernia, gallbladder, appendix, piles and abdominal problems. Your surgeon will explain whether laparoscopic or open surgery suits you, and the risks and recovery time of each.",
     doctorGroup: "General & Laparoscopic Surgery",
   },
   {
@@ -66,7 +66,7 @@ export const departments: Department[] = [
     slug: "anaesthesiology",
     name: "Anaesthesiology",
     description:
-      "Our anaesthetists keep you safe, comfortable and pain-free before, during and after surgery, and look after patients in intensive care.",
+      "Our anaesthetists assess you before surgery, give anaesthesia during it, manage pain afterwards and care for patients in intensive care.",
   },
   {
     slug: "cardiology",
@@ -121,7 +121,7 @@ export const departments: Department[] = [
     slug: "psychiatry",
     name: "Psychiatry",
     description:
-      "Private, respectful support for stress, sleeplessness, depression, anxiety, addiction and memory concerns. Nothing you share leaves this room.",
+      "Private, respectful support for stress, sleeplessness, depression, anxiety, addiction and memory concerns. Consultations are private, and what you share is kept confidential except where the law requires otherwise.",
     doctorGroup: "Psychiatry",
   },
   {
@@ -142,7 +142,7 @@ export const departments: Department[] = [
     slug: "trauma-emergency",
     name: "Trauma & Emergency Centre",
     description:
-      "Open 24 hours, every day, for accidents, injuries, chest pain, breathlessness and other emergencies — with an on-duty team ready the moment you arrive.",
+      "Open 24 hours, every day, for accidents, injuries, chest pain, breathlessness and other emergencies — with a duty doctor and team in casualty at all hours.",
   },
   {
     slug: "physiotherapy-rehabilitation",
@@ -154,7 +154,7 @@ export const departments: Department[] = [
     slug: "preventive-health-care",
     name: "Preventive Health Care Centre",
     description:
-      "Regular health check-ups and screening that catch problems early — before they become serious — with clear advice on what to do next.",
+      "Health check-ups and screening tests, with a doctor's review of your results.",
   },
   {
     slug: "healthy-ageing",

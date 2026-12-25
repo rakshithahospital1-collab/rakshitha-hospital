@@ -12,7 +12,7 @@ import {
 
 import diagnostics from "@/assets/hospital/lab-reception.jpg";
 import { facilities } from "@/data/facilities";
-import { PageHeader, SectionHeading, PlaceholderNote } from "@/components/site/Section";
+import { PageHeader, SectionHeading } from "@/components/site/Section";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { HealthPackagesSection } from "@/components/site/HealthPackagesSection";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
@@ -55,7 +55,7 @@ function Facilities() {
       <PageHeader
         eyebrow="Facilities"
         title="Support services around your treatment"
-        description="Everything below sits inside the same building, so tests, therapy and emergency care stay in one place."
+        description="Emergency care, diagnostics and physiotherapy are in the hospital building; CT and MRI are arranged through partner centres nearby."
       />
 
       <section className="section-shell py-16">
@@ -72,7 +72,7 @@ function Facilities() {
           <TabsContent value="facilities" className="mt-8">
             <h2 className="sr-only">Facilities and services</h2>
             <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {facilities.map((f) => {
+              {facilities.filter((f) => !f.pending).map((f) => {
                 const Icon = icons[f.icon];
                 return (
                   <li
@@ -104,14 +104,6 @@ function Facilities() {
               })}
             </ul>
 
-            <div className="mt-10 max-w-3xl">
-              <PlaceholderNote>
-                <strong className="font-semibold text-foreground">Awaiting from the hospital:</strong>{" "}
-                the confirmed facilities list — ambulance coverage, pharmacy timings, blood bank
-                arrangement, number of operation theatres and ICU beds. The five dashed cards above are
-                reserved for those, so nothing needs rebuilding.
-              </PlaceholderNote>
-            </div>
 
             <div className="mt-14 grid items-center gap-10 rounded-lg border border-border bg-secondary/40 p-6 lg:grid-cols-2 lg:p-10">
               <img
@@ -126,7 +118,7 @@ function Facilities() {
                 <SectionHeading
                   eyebrow="Diagnostic centre"
                   title="Tests and reports without the extra trip"
-                  description="Laboratory investigations, X-ray, ultrasound, ECG and 2D Echo are done in-house. CT and MRI scans are arranged through trusted partner centres nearby."
+                  description="Laboratory investigations, X-ray, ultrasound, ECG and 2D Echo are done in-house. CT and MRI scans are arranged through partner centres nearby."
                 />
                 <WhatsAppButton
                   className="mt-7"
@@ -138,10 +130,9 @@ function Facilities() {
           </TabsContent>
 
           <TabsContent value="packages" className="mt-8">
-            <h2 className="text-2xl text-foreground">Preventive health check-up packages</h2>
+            <h2 className="text-2xl text-foreground">Health check-up packages</h2>
             <p className="mt-2 max-w-2xl text-muted-foreground">
-              A regular check-up is the cheapest treatment there is. Our package list is being
-              finalised — the structure below shows how it will be presented.
+              Check-up packages with the tests included and the price of each.
             </p>
             <div className="mt-8">
               <HealthPackagesSection />

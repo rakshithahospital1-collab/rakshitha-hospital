@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { departments } from "@/data/departments";
 import { doctors } from "@/data/doctors";
-import { PageHeader, PlaceholderNote } from "@/components/site/Section";
+import { PageHeader } from "@/components/site/Section";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 
 export const Route = createFileRoute("/departments")({
@@ -12,7 +12,7 @@ export const Route = createFileRoute("/departments")({
       {
         name: "description",
         content:
-          "All 25 departments at Rakshitha Hospital, Dilsukhnagar — cardiology, orthopaedics, gynaecology, neurosurgery, oncology, paediatrics, trauma & emergency and more.",
+          "Departments at Rakshitha Hospital, Dilsukhnagar — cardiology, orthopaedics, gynaecology, neurosurgery, oncology, paediatrics, trauma & emergency and more.",
       },
       { property: "og:title", content: "Departments & Specialties | Rakshitha Hospital" },
       {
@@ -26,8 +26,6 @@ export const Route = createFileRoute("/departments")({
 });
 
 function Departments() {
-  const pending = departments.filter((d) => d.pendingConfirmation);
-
   return (
     <>
       <PageHeader
@@ -83,16 +81,6 @@ function Departments() {
           })}
         </ol>
 
-        {pending.length > 0 ? (
-          <div className="mt-10 max-w-3xl">
-            <PlaceholderNote>
-              <strong className="font-semibold text-foreground">To confirm with the hospital:</strong>{" "}
-              {pending.map((d) => d.name).join(" and ")}{" "}
-              appear in the doctors list but were not in the original department list. They are shown
-              here so those consultants aren't orphaned — please confirm before the site goes live.
-            </PlaceholderNote>
-          </div>
-        ) : null}
       </section>
     </>
   );

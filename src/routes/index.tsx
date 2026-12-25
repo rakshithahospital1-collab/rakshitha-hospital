@@ -9,7 +9,6 @@ import { doctors } from "@/data/doctors";
 import { SectionHeading } from "@/components/site/Section";
 import { WhatsAppButton, CallButton } from "@/components/site/WhatsAppButton";
 import { DoctorCard } from "@/components/site/DoctorCard";
-import { TestimonialSlider } from "@/components/site/TestimonialSlider";
 import { MapEmbed } from "@/components/site/MapEmbed";
 
 export const Route = createFileRoute("/")({
@@ -19,13 +18,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Multi-specialty hospital in Chaitanyapuri, Dilsukhnagar since 2012 — 23 departments, 38+ consultants, 24×7 trauma & emergency centre and an on-site diagnostic centre.",
+          "Multi-specialty hospital in Chaitanyapuri, Dilsukhnagar since 2012, with an on-site diagnostic centre and a 24-hour emergency and trauma centre.",
       },
       { property: "og:title", content: "Rakshitha Hospital, Dilsukhnagar | Multi-Specialty Hospital, Hyderabad" },
       {
         property: "og:description",
         content:
-          "Multi-specialty hospital in Chaitanyapuri, Dilsukhnagar since 2012 — 23 departments, 38+ consultants, 24×7 trauma & emergency centre and an on-site diagnostic centre.",
+          "Multi-specialty hospital in Chaitanyapuri, Dilsukhnagar since 2012, with an on-site diagnostic centre and a 24-hour emergency and trauma centre.",
       },
     ],
   }),
@@ -33,32 +32,32 @@ export const Route = createFileRoute("/")({
 });
 
 const trust = [
-  { label: `Caring for patients since ${site.established}`, value: "14+ years" },
-  { label: "Departments & specialties", value: `${departments.length}` },
-  { label: "Consultants & surgeons", value: `${site.stats.doctors}+` },
-  { label: "Trauma & Emergency Centre", value: "24×7" },
+  { label: "Caring for patients in Dilsukhnagar", value: `Since ${site.established}` },
+  { label: "Departments", value: `${departments.length}` },
+  { label: "Consultants", value: `${doctors.length}` },
+  { label: "Emergency and trauma", value: "24×7" },
 ];
 
 const whyUs = [
   {
     icon: Stethoscope,
-    title: "Multi-specialty under one roof",
-    text: "From general medicine to neurosurgery, most conditions can be diagnosed and treated here — without sending you across the city.",
+    title: "Departments under one roof",
+    text: `${departments.length} departments, from general medicine to neurosurgery, in one building.`,
   },
   {
     icon: ShieldCheck,
-    title: "Experienced consultants",
-    text: "A team of 38+ qualified doctors and surgeons, many with super-specialty training, who explain things in plain language.",
+    title: "Consultants",
+    text: `${doctors.length} consultants; each doctor's qualifications are listed on Our Doctors.`,
   },
   {
     icon: Activity,
     title: "24×7 emergency & trauma",
-    text: "An emergency team on duty every hour of every day for accidents, chest pain, breathlessness and sudden illness.",
+    text: "A duty doctor and team in casualty at all hours.",
   },
   {
     icon: FlaskConical,
     title: "Diagnostics on site",
-    text: "Laboratory, X-ray, ultrasound, ECG and 2D Echo in the same building, so reports reach your doctor quickly.",
+    text: "Laboratory, X-ray, ultrasound, ECG and 2D Echo in the building; CT and MRI through partner centres.",
   },
 ];
 
@@ -89,9 +88,9 @@ function Home() {
               </span>
             </h1>
             <p className="mt-5 max-w-xl text-muted-foreground">
-              A multi-specialty hospital caring for families across Hyderabad — with{" "}
-              {departments.length} departments, {site.stats.doctors}+ consultants, an on-site
-              diagnostic centre and an emergency team on duty around the clock.
+              A multi-specialty hospital in Chaitanyapuri, Dilsukhnagar, since {site.established}, with{" "}
+              {departments.length} departments, {doctors.length} consultants, an on-site diagnostic
+              centre and a 24-hour emergency and trauma centre.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <WhatsAppButton size="lg" />
@@ -102,7 +101,7 @@ function Home() {
           <div className="overflow-hidden rounded-lg border border-border bg-card">
             <img
               src={heroCare}
-              alt="Modern operation theatre at Rakshitha Hospital with surgical lights, monitors and advanced equipment"
+              alt="Operation theatre at Rakshitha Hospital"
               width={1600}
               height={912}
               className="aspect-video w-full object-cover"
@@ -205,14 +204,25 @@ function Home() {
 
       <section className="border-y border-border bg-secondary/40">
         <div className="section-shell py-16">
-          <SectionHeading
-            eyebrow="Patient voices"
-            title="What families say about us"
-            description="In their own words — experiences shared by patients and families treated at Rakshitha Hospital."
-          />
-          <div className="mt-8">
-            <TestimonialSlider />
-          </div>
+          <SectionHeading eyebrow="Plan your visit" title="Before your visit" />
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+            <li className="rounded-lg border border-border bg-card p-5">
+              <h3 className="text-lg text-foreground">OP timings</h3>
+              <p className="mt-1 text-muted-foreground">
+                OP timings vary by department. Call{" "}
+                <a href={site.phones.main.href} className="font-semibold text-primary hover:underline">
+                  {site.phones.main.display}
+                </a>{" "}
+                to confirm before you come.
+              </p>
+            </li>
+            <li className="rounded-lg border border-border bg-card p-5">
+              <h3 className="text-lg text-foreground">What to bring</h3>
+              <p className="mt-1 text-muted-foreground">
+                Previous prescriptions, reports and a photo ID.
+              </p>
+            </li>
+          </ul>
         </div>
       </section>
 

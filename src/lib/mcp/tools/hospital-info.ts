@@ -1,5 +1,7 @@
 import { defineTool } from "@lovable.dev/mcp-js";
 import { site } from "@/data/site";
+import { departments } from "@/data/departments";
+import { doctors } from "@/data/doctors";
 
 export default defineTool({
   name: "get_hospital_info",
@@ -17,8 +19,8 @@ export default defineTool({
       phones: Object.values(site.phones).map((p) => ({ label: p.label, number: p.display })),
       email: site.email,
       whatsapp: `+${site.whatsappNumber}`,
-      departments: site.stats.departments,
-      doctors: site.stats.doctors,
+      departments: departments.length,
+      doctors: doctors.length,
       directions: `https://www.google.com/maps/dir/?api=1&destination=${site.mapsQuery}`,
     };
 

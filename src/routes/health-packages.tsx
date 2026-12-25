@@ -10,13 +10,13 @@ export const Route = createFileRoute("/health-packages")({
       {
         name: "description",
         content:
-          "Preventive health check-up packages at Rakshitha Hospital, Dilsukhnagar. Package details and pricing are being finalised — enquire on WhatsApp.",
+          "Health check-up packages at Rakshitha Hospital, Dilsukhnagar, with the tests included and the price of each.",
       },
       { property: "og:title", content: "Health Check-up Packages | Rakshitha Hospital" },
       {
         property: "og:description",
         content:
-          "Preventive health screening at our Dilsukhnagar hospital. Ask us about current packages and pricing.",
+          "Check-up packages with the tests included and the price of each.",
       },
     ],
   }),
@@ -28,8 +28,8 @@ function HealthPackages() {
     <>
       <PageHeader
         eyebrow="Health packages"
-        title="Preventive check-ups"
-        description="A regular check-up is the cheapest treatment there is. Our package list is being finalised — the structure below shows how it will be presented."
+        title="Health check-ups"
+        description="Check-up packages with the tests included and the price of each."
       />
 
       <section className="section-shell py-16">
